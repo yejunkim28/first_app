@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Assistant</title>
+<link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>Assistant</span>
+      </div>
+
+      <div class="panel">
+        <h2>To-Do</h2>
+        <ul id="todo-list" class="item-list"></ul>
+      </div>
+
+      <div class="panel">
+        <h2>Schedule</h2>
+        <ul id="event-list" class="item-list"></ul>
+      </div>
+    </aside>
+
+    <main class="chat">
+      <div id="messages" class="messages">
+        <div class="msg assistant">
+          <div class="bubble">Hi! I can answer questions, and manage your to-dos and schedule. Try "add buy milk to my to-do list" or "what's on my schedule?"</div>
+        </div>
+      </div>
+
+      <form id="chat-form" class="composer">
+        <input id="chat-input" type="text" placeholder="Ask me anything..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
